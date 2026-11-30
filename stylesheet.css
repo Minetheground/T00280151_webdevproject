@@ -53,14 +53,14 @@ footer{
 
     display: block;
     font-family: monospace;
-
+    
     position: absolute;
     bottom: 0%;
-    text-align: left;
+    text-align: centre;
     font-size: 0.9rem;
     margin-top: 10%;
-    left: 45%;
-    
+    margin-left:-8px;
+    width:100%;
     background-color: black;
 }
 
@@ -99,6 +99,18 @@ footer{
 
     
 }
+.image-header{
+
+    float:right;
+    margin-top: -82px;   
+    
+}
+
+h3{
+    font-size:30px;
+    color: lightgreen;
+    font-family: arial rounded MT;
+}
 
 .preview-text{
     right: 10%;
@@ -126,13 +138,29 @@ footer{
 
     color: rgb(255, 255, 255);
    
-    float: left;
+    float: right;
+    margin-right: 175px;
+    margin-top: 17px;
     font-family: 'Transport Heavy';
     text-align:center;
-    font-size: 1.60rem;
+    font-size: 1.31rem;
+    padding: 12px;
     align-items: center;
     background-color: rgba(106, 5, 238, 0.377);
+    border: solid 6px black;
+    border-radius: 12px;
  
+}
+
+.recentPosts{
+
+    position:fixed;
+    bottom:18rem;
+    left:2%;
+    color: white;
+    border: red 5px solid;
+    font-size: 26px;
+    font-family: arial rounded MT;
 }
 
 
