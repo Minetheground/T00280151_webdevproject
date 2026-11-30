@@ -59,13 +59,14 @@ footer{
     font-family: monospace;
     
     position: absolute;
-    bottom: 0%;
+    bottom: -100%;
     text-align: centre;
     font-size: 0.9rem;
     margin-top: 10%;
     margin-left:-8px;
     width:100%;
     background-color: black;
+    margin-bottom:20%;
 }
 
 .test {
@@ -158,26 +159,37 @@ h3{
 
 .recentPosts{
     font-size: 23px;
-    position:fixed;
-    bottom:13rem;
-    left:2%;
+    position: absolute;
+    
     color: white;
     border: red 5px solid;
-    font-size: 26px;
+    margin-top: 25%;
     font-family: arial rounded MT;
+    
+  
+}
+
+.postHeadings{
+    margin-left:-1%;
 }
 
 .posts {
     
     font-family: arial;
     list-style: none;
+    float:left;
+    font-size: 1.7rem;
+      
 }
 
 .tiles{
-    text-align: center;
-    font-size: 1.4rem;
+    
+    
 
+}
 
+li h2{
+     font-size: 1.4rem;
 }
 
 
