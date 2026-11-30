@@ -8,6 +8,10 @@
 
 }
 
+header{
+    padding-bottom:2.6%;
+}
+
 .sideLinks {
  
  text-align: center;
@@ -114,7 +118,7 @@ h3{
 
 .preview-text{
     right: 10%;
-   
+    font-size: 1.7rem;
     color: white;
     width: 98%;
     margin-bottom: -0%;
@@ -153,9 +157,9 @@ h3{
 }
 
 .recentPosts{
-
+    font-size: 23px;
     position:fixed;
-    bottom:18rem;
+    bottom:13rem;
     left:2%;
     color: white;
     border: red 5px solid;
@@ -164,8 +168,15 @@ h3{
 }
 
 .posts {
-    font-size: 12px;
+    
     font-family: arial;
+    list-style: none;
+}
+
+.tiles{
+    text-align: center;
+    font-size: 1.4rem;
+
 
 }
 
