@@ -135,7 +135,7 @@ h3{
     background-color:rgb(85, 85, 20);
     border-right: solid 7px rgb(68, 68, 62); 
     border-top: solid 7px rgb(158, 153, 136); 
-    font-family: 'NewBrunel';
+    font-family: 'Consolas';
     float: right;
 }
 
@@ -146,7 +146,7 @@ h3{
     float: right;
     margin-right: 9%;
     margin-top: 1.0%;
-    font-family: 'Transport Heavy';
+    font-family: 'Consolas';
     text-align:center;
     font-size: 1.31rem;
     padding: 12px;
@@ -163,7 +163,7 @@ h3{
    
     width: 40%;
     margin-left: 29%;
-    font-family: 'Transport Heavy';
+    font-family: 'Consolas';
     text-align:center;
     font-size: 1.31rem;
     position:absolute;
@@ -187,8 +187,21 @@ h3{
   
 }
 
+.posts{
+    font-size: 1rem;
+    position: absolute;
+    
+    color: white;
+    
+    margin-top: 5%;
+    font-family: arial rounded MT;
+    
+  
+}
+
 .postsHeading{
-    margin-left:-54%;
+    
+    
 }
 
 .posts {
