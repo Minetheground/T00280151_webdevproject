@@ -48,7 +48,7 @@ a:hover {
 .title {
 
     color: rgb(255, 255, 255);
-    font-family: 'Transport Heavy';
+    font-family: 'Consolas';
 
 
 }
@@ -157,6 +157,24 @@ h3{
  
 }
 
+.maintext{
+
+    color: rgb(255, 255, 255);
+   
+    width: 40%;
+    margin-left: 29%;
+    font-family: 'Transport Heavy';
+    text-align:center;
+    font-size: 1.31rem;
+    position:absolute;
+    align-items: center;
+    align-content: center;
+    background-color: rgba(106, 5, 238, 0.377);
+    border: solid 6px black;
+    border-radius: 12px;
+ 
+}
+
 .recentPosts{
     font-size: 23px;
     position: absolute;
@@ -199,6 +217,12 @@ li h2{
      padding: 1.6%;
      margin-top:-2%;
      margin-bottom: 0%;
+}
+
+.listsInMainText{
+
+    text-align: left;
+
 }
 
 
