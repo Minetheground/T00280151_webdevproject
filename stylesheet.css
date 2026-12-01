@@ -162,34 +162,43 @@ h3{
     position: absolute;
     
     color: white;
-    border: red 5px solid;
+    
     margin-top: 25%;
     font-family: arial rounded MT;
     
   
 }
 
-.postHeadings{
-    margin-left:-1%;
+.postsHeading{
+    margin-left:-54%;
 }
 
 .posts {
     
     font-family: arial;
     list-style: none;
-    float:left;
+    padding-left: 0px;
     font-size: 1.7rem;
+    border-right:solid rgb(83, 72, 72) 8px;
+    border-bottom: solid 6px rgb(207, 207, 207);
+    border-top: solid 2px rgb(148, 126, 126);
+    border-left: solid 2px rgb(148, 126, 126);
+    
+    
+    
       
 }
 
-.tiles{
-    
-    
-
+li{
+   
 }
 
 li h2{
      font-size: 1.4rem;
+     background-color: grey;
+     padding: 1.6%;
+     margin-top:-2%;
+     margin-bottom: 0%;
 }
 
 
