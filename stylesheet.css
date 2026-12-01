@@ -4,7 +4,7 @@
   
     text-align: center;
     background: linear-gradient(to left, rgb(24, 66, 77), rgb(49, 83, 83), rgb(41, 86, 97));
- 
+    
 
 }
 
@@ -144,8 +144,8 @@ h3{
     color: rgb(255, 255, 255);
    
     float: right;
-    margin-right: 9%;
-    margin-top: 1.0%;
+    margin-right: 34%;
+    margin-top: -20.0%;
     font-family: 'Consolas';
     text-align:center;
     font-size: 1.31rem;
@@ -195,13 +195,14 @@ h3{
     
     font-family: arial;
     list-style: none;
-    padding-left: 0px;
+    padding-left: 0%;
     font-size: 1.7rem;
     border-right:solid rgb(83, 72, 72) 8px;
     border-bottom: solid 6px rgb(207, 207, 207);
     border-top: solid 2px rgb(148, 126, 126);
     border-left: solid 2px rgb(148, 126, 126);
     display:inline-block;
+    list-style-position:inside;
     background-color: grey;
     
     
@@ -209,17 +210,19 @@ h3{
 }
 
 .postsHeading{
-    margin-right: 70%;
-    position: absolute;
-    margin-top: -40px;
+   position: absolute;
+    margin-top: -3%;
+    
 }
+
 
 li h2{
      font-size: 1.4rem;
      background-color: grey;
-     padding: 1.6%;
-     margin-top:-2%;
+     padding: 0%;
+     margin-top:-1%;
      margin-bottom: 0%;
+     list-style-position: outside;
     
 }
 .boxes{
@@ -234,7 +237,8 @@ li h2{
 
 
 .squareImages{
-    height: 18rem;
+    height: 19rem;
+   
 }
 
 
