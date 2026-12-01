@@ -187,22 +187,9 @@ h3{
   
 }
 
-.posts{
-    font-size: 1rem;
-    position: absolute;
-    
-    color: white;
-    
-    margin-top: 5%;
-    font-family: arial rounded MT;
-    
-  
-}
 
-.postsHeading{
-    
-    
-}
+
+
 
 .posts {
     
@@ -214,14 +201,17 @@ h3{
     border-bottom: solid 6px rgb(207, 207, 207);
     border-top: solid 2px rgb(148, 126, 126);
     border-left: solid 2px rgb(148, 126, 126);
-    
+    display:inline-block;
+    background-color: grey;
     
     
       
 }
 
-li{
-   
+.postsHeading{
+    margin-right: 70%;
+    position: absolute;
+    margin-top: -40px;
 }
 
 li h2{
@@ -230,12 +220,21 @@ li h2{
      padding: 1.6%;
      margin-top:-2%;
      margin-bottom: 0%;
+    
+}
+.boxes{
+    
 }
 
 .listsInMainText{
 
     text-align: left;
 
+}
+
+
+.squareImages{
+    height: 18rem;
 }
 
 
