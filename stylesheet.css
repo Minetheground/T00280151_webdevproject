@@ -254,12 +254,12 @@ p {
 
     color: rgb(255, 255, 255);
    
-    width: 40%;
+    width: 32%;
     margin-left: 19%;
     font-family: 'Consolas';
     text-align:center;
-    font-size: 1.31rem;
-  
+    font-size: 1.51rem;
+    position: absolute;
     
     background-color: rgba(106, 5, 238, 0.377);
     border: solid 6px rgb(0, 0, 0);
@@ -272,13 +272,26 @@ p {
 
 
 .blogPiece{
-     float:left;
-    margin-left: 50%;
+     
+    
+    text-align: center;
+    border: solid red 5px;
+    color:green;
+    
+
 }
 
-.blogPiece h2{
-    margn
+.blog-image{
+   float:right;
+   margin-right: 6%;
+
+   border: green 8px solid;
+   border-radius: 3%;
 }
+
+
+
+
 
 
 
